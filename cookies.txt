@@ -1,0 +1,27 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.trustpilot.com	TRUE	/	TRUE	1820453698	TP.uuid	7de48a34-fd3c-486d-942a-4dc989b31229
+.trustpilot.com	TRUE	/	FALSE	1817440358	ajs_anonymous_id	66670d86-4b6f-49f3-b88b-4a661207b849
+.trustpilot.com	TRUE	/	FALSE	0	amplitude_idundefinedtrustpilot.com	eyJvcHRPdXQiOmZhbHNlLCJzZXNzaW9uSWQiOm51bGwsImxhc3RFdmVudFRpbWUiOm51bGwsImV2ZW50SWQiOjAsImlkZW50aWZ5SWQiOjAsInNlcXVlbmNlTnVtYmVyIjowfQ==
+.trustpilot.com	TRUE	/	FALSE	1793669688	_gcl_au	1.1.1706960190.1785893688
+.trustpilot.com	TRUE	/	TRUE	0	lc_referrer_url	https%3A%2F%2Fwww.google.com%2F
+.trustpilot.com	TRUE	/	TRUE	1801445687	fc_referrer_url	https%3A%2F%2Fwww.google.com%2F
+www.trustpilot.com	FALSE	/	TRUE	0	_hjHasCachedUserAttributes	true
+.trustpilot.com	TRUE	/	FALSE	1820464352	_ga	GA1.1.1388610517.1785893688
+.trustpilot.com	TRUE	/	TRUE	1817429689	OptanonAlertBoxClosed	2026-08-05T01:34:49.343Z
+.trustpilot.com	TRUE	/	FALSE	1801445698	g_state	{"i_l":0,"i_ll":1785893688545,"i_e":{"enable_itp_optimization":24},"i_et":1785893688545}
+.trustpilot.com	TRUE	/	TRUE	1793669700	tp-consumer-id	6a729343c7f73325e17d8136
+.trustpilot.com	TRUE	/	TRUE	1793669700	jwt	eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25zdW1lcklkIjoiNmE3MjkzNDNjN2Y3MzMyNWUxN2Q4MTM2IiwiaGFzQWNjZXB0ZWRUZXJtcyI6dHJ1ZSwiaXNCbG9ja2VkRm9yUmVwb3J0aW5nIjpmYWxzZSwiYWNjZXNzVG9rZW4iOiJNRTZQM2hQcmhLOXR5YW5QY1VlcHNvZ1pyVnNjIiwiYXV0aGVudGljYXRpb25Tb3VyY2UiOiJnb29nbGUiLCJpYXQiOjE3ODU4OTM3MDAsImV4cCI6MTc5MzY2OTcwMH0.ZmUkeDi31erjbfNvYRXgpc2SnCy_oM9r139hDvdCHwc
+.trustpilot.com	TRUE	/	FALSE	1817440358	ajs_user_id	a3cb341878bb9a02209c45e75d8ac2d106a7d2c3
+www.trustpilot.com	FALSE	/	FALSE	1785980104	Lda_aKUr6BGRn	hipodi.com/r/v2?
+www.trustpilot.com	FALSE	/	FALSE	1785980104	Lda_aKUr6BGRr	0
+.trustpilot.com	TRUE	/	TRUE	1817440351	_hjSessionUser_391767	eyJpZCI6IjRkYjkxZjZmLTA4NzEtNWZmOS1iYTQ4LTUyZmRjNTk1M2NhZCIsImNyZWF0ZWQiOjE3ODU4OTM2ODc0NzksImV4aXN0aW5nIjp0cnVlfQ==
+www.trustpilot.com	FALSE	/	FALSE	1785962821	Fm_kZf8ZQvmX	1
+www.trustpilot.com	FALSE	/	FALSE	1786501561	Ac_aqK8DtrDS	6
+.trustpilot.com	TRUE	/	TRUE	1785909706	_hjSession_391767	eyJpZCI6Ijk4YWEwNzU2LTdiYjctNDNhMS1hMTRiLTc5YzBkYTA0ZTViZCIsImMiOjE3ODU5MDM4MDMzNjQsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjowLCJzcCI6MH0=
+.trustpilot.com	TRUE	/	TRUE	1817440351	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Aug+05+2026+11%3A32%3A31+GMT%2B0700+(Western+Indonesia+Time)&version=202606.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=62d1fea5-8be9-4054-bc65-cd3e456655d6&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&lastConsentTs=1785893689&intType=1&crTime=1785893689886&geolocation=ID%3BJB&AwaitingReconsent=false
+.trustpilot.com	TRUE	/	FALSE	1820464352	_ga_11HBWMC274	GS2.1.s1785903801$o2$g1$t1785904352$j53$l0$h0
+.trustpilot.com	TRUE	/	FALSE	1820464352	amplitude_id_67f7b7e6c8cb1b558b0c5bda2f747b07trustpilot.com	eyJkZXZpY2VJZCI6IjY2NjcwZDg2LTRiNmYtNDlmMy1iODhiLTRhNjYxMjA3Yjg0OSIsInVzZXJJZCI6ImEzY2IzNDE4NzhiYjlhMDIyMDljNDVlNzVkOGFjMmQxMDZhN2QyYzMiLCJvcHRPdXQiOmZhbHNlLCJzZXNzaW9uSWQiOjE3ODU5MDI2OTA2NjEsImxhc3RFdmVudFRpbWUiOjE3ODU5MDQzNTI0MTksImV2ZW50SWQiOjQyLCJpZGVudGlmeUlkIjo0LCJzZXF1ZW5jZU51bWJlciI6NDZ9
+.www.trustpilot.com	TRUE	/	TRUE	1786253750	aws-waf-token	45d6b2a1-d3a0-46a2-9e83-bea9416f876e:GgoAbBkmUJVBAAAA:yIcylbsIIgnP813Zaod5SugWb5hD5F+E8u/6XMqivyPO23GEcavDzcCVAZ5+/JnjD2X37jYKA4m3SlVCdzXR+GcMCkoIcj0FhnpTCWM4QPJQ/OKHz8XdJY9DogOapGjVmtJAVHYUSYr8pWc3Yh8O2NBSDLM0mzL6vEWP6UHl5bp226BdoqtSvlCDXS31G4nfUUHukydiCl45EEgssHCESmTbbrnUJ7PlbKTB5U6efT9avhMQzZntiCMs4bKO1fuymFqvDRuKkvy5yGFpbl+J9+yqrjqYqRt0sEUFLdQ7INJ6yrPyqIGH4Kmm7uXcB8n7KAqw4Kk9st/EiewmRJiAx231
